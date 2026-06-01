@@ -1,0 +1,10 @@
+{
+    "name": "pesawaran/smarttour-ai",
+    "description": "Chatbot Rekomendasi Wisata Berbasis NLP untuk Kabupaten Pesawaran",
+    "require": {
+        "sastrawi/sastrawi": "^1.2"
+    },
+    "autoload": {
+        "classmap": ["nlp/"]
+    }
+}
